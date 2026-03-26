@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Personal Insights & Projects</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Archive</a>
+        </nav>
+        <button id="theme-toggle" style="margin-top: 10px; padding: 5px 10px; cursor: pointer;">Switch Theme</button>
+    </header>
+
+   <main class="container">
+
+    <section class="projects-grid">
+        <h2 style="grid-column: 1 / -1;">Technical Projects</h2>
+        
+        <div class="post">
+            <h3>Hotel Management System</h3>
+            <p><strong>Tools:</strong> Python, VS Code</p>
+            <p>A functional system designed to manage bookings, guest data, and room availability efficiently.</p>
+            <a href="#" class="read-more">View Code on GitHub</a>
+        </div>
+
+        <div class="post">
+            <h3>Data Pipeline & Analytics</h3>
+            <p><strong>Tools:</strong> Supervised Learning, Statistics</p>
+            <p>Built a classification model to analyze data sets and identify key "Association" patterns.</p>
+            <a href="#" class="read-more">View Case Study</a>
+        </div>
+    </section>
+
+    <section class="posts">
+        <article class="post">
+            <h2>Troubleshooting the Dell OptiPlex 7010</h2>
+            <p class="date">Published on March 18, 2026</p>
+            <p>Today I tackled some persistent Wi-Fi connectivity issues on my Dell 7010. After navigating the manufacturer's support site and updating the drivers, the system is finally stable.</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <article class="post">
+            <h2>My Path to Data Science</h2>
+            <p class="date">Published on March 23, 2026</p>
+            <p>I've been diving deep into supervised learning and data pipelines. Understanding classification models has been a game-changer for my upcoming job applications.</p>
+            <a href="#" class="read-more">Read More →</a>
+        </article>
+
+        <section class="contact-form post">
+            <h3>Get in Touch</h3>
+            <form>
+                <label for="email">Your Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                <br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" rows="4" style="width: 100%;"></textarea>
+                <br><br>
+                <button type="submit" style="background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Send Message</button>
+            </form>
+        </section>
+    </section>
+
+    <aside class="sidebar">
+        <h3>About Me</h3>
+        <p>Tech enthusiast and aspiring Data Scientist. I enjoy troubleshooting hardware, building data pipelines, and exploring modern web development.</p>
+        
+        <h3>Technical Skills</h3>
+        <ul>
+            <aside class="sidebar">
+    <h3>Professional Links</h3>
+    <a href="Natnael Balcha new CV.pdf" class="btn" download style="display: block; text-align: center; background: #27ae60;">
+        Download My CV (PDF)
+    </a>
+</aside>
+            <li>Data Analytics</li>
+            <li>Machine Learning</li>
+            <li>Hardware Troubleshooting</li>
+            <li>Windows System Admin</li>
+        </ul>
+    </aside>
+
+</main>
+
+    <footer>
+        <p>&copy; 2026 My Personal Blog</p>
+    </footer>
+    <script>
+    // Automatically update the year in the footer
+    const yearSpan = document.querySelector('footer p');
+    yearSpan.innerHTML = `&copy; ${new Date().getFullYear()} My Personal Blog`;
+
+    // Simple interaction alert
+    const readMoreLinks = document.querySelectorAll('.read-more');
+    readMoreLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert("This feature is coming soon! You'll be able to read the full article here.");
+        });
+    });
+    const btn = document.getElementById("theme-toggle");
+btn.addEventListener("click", function() {
+  document.body.classList.toggle("dark-theme");
+});
+</script>
+   
+</body>
+ 
+</html>
