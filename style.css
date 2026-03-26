@@ -114,3 +114,30 @@ body.dark-theme {
 .btn:hover {
     background: #34495e;
 }
+/* Add a smooth transition to everything */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Make project cards lift up when you hover over them */
+.post:hover {
+    transform: translateY(-5-px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    border-color: #3498db;
+}
+
+/* Style the Download CV button to look like a real call-to-action */
+.btn {
+    background: #27ae60;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background: #219150;
+    filter: brightness(1.1);
+}

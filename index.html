@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Natnael Balcha | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,6 +24,7 @@
             <h2 style="grid-column: 1 / -1;">Technical Projects</h2>
             
             <div class="post">
+                <img src="Captureg.JPG" alt="Hotel System Interface" style="width:100%; border-radius:8px; margin-bottom:10px;">
                 <h3>Hotel Management System</h3>
                 <p><strong>Tools:</strong> Python, VS Code</p>
                 <p>A functional system designed to manage bookings, guest data, and room availability efficiently.</p>
@@ -30,6 +32,7 @@
             </div>
 
             <div class="post">
+                <img src="project-screenshot.png" alt="Data Analytics Dashboard" style="width:100%; border-radius:8px; margin-bottom:10px;">
                 <h3>Data Pipeline & Analytics</h3>
                 <p><strong>Tools:</strong> Supervised Learning, Statistics</p>
                 <p>Built a classification model to analyze data sets and identify key "Association" patterns.</p>
@@ -55,43 +58,46 @@
             <section class="contact-form post">
                 <h3>Get in Touch</h3>
                 <form>
-                    <label for="email">Your Email:</label><br>
-                    <input type="email" id="email" name="email" placeholder="email@example.com" required>
-                    <br><br>
-                    <label for="message">Message:</label><br>
-                    <textarea id="message" rows="4" style="width: 100%;"></textarea>
-                    <br><br>
-                    <button type="submit" style="background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">Send Message</button>
+                    <input type="email" placeholder="email@example.com" required style="width:90%; margin-bottom:10px; padding:8px;">
+                    <textarea rows="4" placeholder="Your message..." style="width: 90%; padding:8px;"></textarea>
+                    <button type="submit" style="background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; display:block; margin-top:10px;">Send Message</button>
                 </form>
             </section>
         </section>
 
         <aside class="sidebar">
             <h3>About Me</h3>
-            <p>Tech enthusiast and aspiring Data Scientist. I enjoy troubleshooting hardware and building data pipelines.</p>
+            <p>Tech enthusiast with a strong foundation in Windows System Administration. Currently transitioning into Data Science, specializing in robust data pipelines and supervised learning models.</p>
             
             <h3>Professional Links</h3>
-            <a href="natnael_cv.pdf" class="btn" download style="display: block; text-align: center; background: #27ae60; color: white; padding: 10px; text-decoration: none; border-radius: 5px; margin-bottom: 20px;">Download My CV</a>
+            <a href="natnael_cv.pdf" class="btn" download style="display: block; text-align: center; background: #27ae60; color: white; padding: 10px; text-decoration: none; border-radius: 5px; margin-bottom: 10px;">Download My CV</a>
+            <a href="certifications.pdf" class="btn" download style="display: block; text-align: center; background: #2980b9; color: white; padding: 10px; text-decoration: none; border-radius: 5px; margin-bottom: 20px;">Download Certifications</a>
 
             <h3>Technical Skills</h3>
-            <ul>
-                <li>Data Analytics</li>
-                <li>Machine Learning</li>
-                <li>Hardware Troubleshooting</li>
-                <li>Windows System Admin</li>
-            </ul>
+            <div class="skills-icons" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 30px;">
+                <div style="text-align: center;"><i class="fab fa-python" style="font-size: 24px; color: #3776ab;"></i><p style="font-size: 11px;">Python</p></div>
+                <div style="text-align: center;"><i class="fas fa-chart-line" style="font-size: 24px; color: #27ae60;"></i><p style="font-size: 11px;">Data Analytics</p></div>
+                <div style="text-align: center;"><i class="fas fa-brain" style="font-size: 24px; color: #e67e22;"></i><p style="font-size: 11px;">Machine Learning</p></div>
+                <div style="text-align: center;"><i class="fab fa-windows" style="font-size: 24px; color: #0078d6;"></i><p style="font-size: 11px;">Windows Admin</p></div>
+            </div>
+
+            <h3>Project Showcase</h3>
+            <div class="video-container" style="margin-bottom:20px;">
+                <video width="100%" controls style="border-radius: 8px; border: 1px solid #ddd;">
+                    <source src="natnael_cv2.mp4" type="video/mp4">
+                </video>
+                <p style="font-size: 12px; color: #666; text-align: center;">Video: System Demo</p>
+            </div>
         </aside>
     </main>
 
     <footer>
-        <p>&copy; 2026 My Personal Blog</p>
+        <p>&copy; 2026 Natnael Balcha | Data Science Portfolio</p>
     </footer>
 
     <script>
         const btn = document.getElementById("theme-toggle");
-        btn.addEventListener("click", function() {
-            document.body.classList.toggle("dark-theme");
-        });
+        btn.addEventListener("click", () => document.body.classList.toggle("dark-theme"));
     </script>
 </body>
 </html>
