@@ -141,3 +141,18 @@ body.dark-theme {
     background: #219150;
     filter: brightness(1.1);
 }
+/* Smooth scrolling when clicking nav links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Hover Effects */
+nav a:hover {
+    color: #3498db !important;
+    text-decoration: underline;
+}
+
+/* Sticky Header Shadow */
+header {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}

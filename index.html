@@ -3,96 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natnael Balcha | Portfolio</title>
+    <title>Natnael Balcha | Tech & Data Science</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Smooth scrolling and root variables for professional colors */
+        html { scroll-behavior: smooth; }
+        :root { --primary: #2c3e50; --accent: #3498db; --success: #27ae60; }
+        
+        /* Modern Header */
+        header { position: sticky; top: 0; z-index: 1000; background: var(--primary); padding: 15px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        /* Hero Section to make it look like a real landing page */
+        .hero { background: #f8f9fa; padding: 60px 20px; text-align: center; border-bottom: 1px solid #eee; margin-bottom: 40px; }
+        .hero h2 { font-size: 2.5rem; color: var(--primary); margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: #666; max-width: 600px; margin: 0 auto 20px; }
+
+        /* Adding a bit of hover depth to cards */
+        .post { transition: transform 0.3s ease, box-shadow 0.3s ease; border: 1px solid #eee; }
+        .post:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        /* Clean Sidebar Buttons */
+        .btn-sidebar { display: block; text-align: center; padding: 12px; border-radius: 8px; text-decoration: none; color: white; font-weight: bold; margin-bottom: 12px; transition: 0.3s; }
+        .btn-sidebar:hover { filter: brightness(1.1); transform: scale(1.02); }
+    </style>
 </head>
-<body>
+<body id="home">
 
     <header>
-        <h1>Personal Insights & Projects</h1>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Archive</a>
-        </nav>
-        <button id="theme-toggle" style="margin-top: 10px; padding: 5px 10px; cursor: pointer;">Switch Theme</button>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; padding: 0 20px;">
+            <div class="logo-container" style="display: flex; align-items: center; gap: 10px;">
+    <div style="background: var(--accent); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.2rem; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+        NB
+    </div>
+    <span style="color: white; font-weight: 300; letter-spacing: 1px; font-size: 1.1rem; text-transform: uppercase;">Natnael <strong style="font-weight: 800;">Balcha</strong></span>
+</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="theme-toggle" style="background: none; border: 1px solid white; color: white; padding: 5px 12px; border-radius: 20px; cursor: pointer;">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
     </header>
 
-    <main class="container">
-        <section class="projects-grid">
-            <h2 style="grid-column: 1 / -1;">Technical Projects</h2>
-            
-            <div class="post">
-                <img src="Captureg.JPG" alt="Hotel System Interface" style="width:100%; border-radius:8px; margin-bottom:10px;">
-                <h3>Hotel Management System</h3>
-                <p><strong>Tools:</strong> Python, VS Code</p>
-                <p>A functional system designed to manage bookings, guest data, and room availability efficiently.</p>
-                <a href="https://github.com/Natnaelba-droid/Hotel-Management-System" class="read-more" target="_blank">View Code on GitHub</a>
-            </div>
+    <section class="hero">
+        <h2>Solving Problems with Data & Logic</h2>
+        <p>A Data Science transitioner with deep roots in Windows Administration and Hardware Troubleshooting.</p>
+        <a href="#projects" style="background: var(--accent); color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold;">Explore My Work</a>
+    </section>
 
-            <div class="post">
-                <img src="project-screenshot.png" alt="Data Analytics Dashboard" style="width:100%; border-radius:8px; margin-bottom:10px;">
-                <h3>Data Pipeline & Analytics</h3>
-                <p><strong>Tools:</strong> Supervised Learning, Statistics</p>
-                <p>Built a classification model to analyze data sets and identify key "Association" patterns.</p>
-                <a href="https://github.com/Natnaelba-droid/Data-Classification-Model" class="read-more" target="_blank">View Case Study</a>
-            </div>
-        </section>
-
-        <section class="posts">
-            <article class="post">
-                <h2>Troubleshooting the Dell OptiPlex 7010</h2>
-                <p class="date">Published on March 18, 2026</p>
-                <p>Resolved persistent Wi-Fi connectivity issues on legacy hardware by updating drivers from the manufacturer's site.</p>
-                <a href="#" class="read-more">Read More →</a>
-            </article>
-
-            <article class="post">
-                <h2>My Path to Data Science</h2>
-                <p class="date">Published on March 23, 2026</p>
-                <p>Exploring supervised learning and preparing for job applications using professional certifications.</p>
-                <a href="#" class="read-more">Read More →</a>
-            </article>
-
-            <section class="contact-form post">
-                <h3>Get in Touch</h3>
-                <form>
-                    <input type="email" placeholder="email@example.com" required style="width:90%; margin-bottom:10px; padding:8px;">
-                    <textarea rows="4" placeholder="Your message..." style="width: 90%; padding:8px;"></textarea>
-                    <button type="submit" style="background: #2c3e50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; display:block; margin-top:10px;">Send Message</button>
-                </form>
+    <main class="container" style="display: grid; grid-template-columns: 2fr 1fr; gap: 40px; max-width: 1200px; margin: auto; padding: 0 20px;">
+        
+        <div class="main-content">
+            <section id="projects" style="margin-bottom: 60px;">
+                <h2 style="border-bottom: 2px solid var(--accent); display: inline-block; margin-bottom: 30px;">Featured Projects</h2>
+                <div class="projects-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="post">
+                        <img src="Captureg.JPG" alt="Hotel System" style="width:100%; height: 200px; object-fit: cover; border-radius:8px 8px 0 0;">
+                        <div style="padding: 15px;">
+                            <h3>Hotel Management System</h3>
+                            <p style="font-size: 0.9rem; color: #666;">Python-based automation for guest data and room management.</p>
+                            <a href="https://github.com/Natnaelba-droid/Hotel-Management-System" class="read-more" target="_blank">Source Code →</a>
+                        </div>
+                    </div>
+                    <div class="post">
+                        <img src="project-screenshot.png" alt="Data Project" style="width:100%; height: 200px; object-fit: cover; border-radius:8px 8px 0 0;">
+                        <div style="padding: 15px;">
+                            <h3>Data Analytics Pipeline</h3>
+                            <p style="font-size: 0.9rem; color: #666;">Statistical classification models focusing on supervised learning.</p>
+                            <a href="https://github.com/Natnaelba-droid/Data-Classification-Model" class="read-more" target="_blank">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
             </section>
-        </section>
+
+            <section id="blog">
+                <h2 style="border-bottom: 2px solid var(--accent); display: inline-block; margin-bottom: 30px;">Technical Blog</h2>
+                <article class="post" style="padding: 20px; margin-bottom: 20px;">
+                    <h3>Troubleshooting the Dell OptiPlex 7010</h3>
+                    <p class="date" style="color: var(--accent); font-weight: bold;">March 18, 2026</p>
+                    <p>How I resolved persistent Wi-Fi connectivity issues by hunting down specific legacy drivers.</p>
+                    <a href="#" class="read-more">Read Full Story</a>
+                </article>
+            </section>
+        </div>
 
         <aside class="sidebar">
-            <h3>About Me</h3>
-            <p>Tech enthusiast with a strong foundation in Windows System Administration. Currently transitioning into Data Science, specializing in robust data pipelines and supervised learning models.</p>
-            
-            <h3>Professional Links</h3>
-            <a href="natnael_cv.pdf" class="btn" download style="display: block; text-align: center; background: #27ae60; color: white; padding: 10px; text-decoration: none; border-radius: 5px; margin-bottom: 10px;">Download My CV</a>
-            <a href="certifications.pdf" class="btn" download style="display: block; text-align: center; background: #2980b9; color: white; padding: 10px; text-decoration: none; border-radius: 5px; margin-bottom: 20px;">Download Certifications</a>
+            <div style="background: #fff; padding: 25px; border-radius: 12px; border: 1px solid #eee;">
+                <h3>Professional Identity</h3>
+                <p style="font-size: 0.95rem; line-height: 1.6;">Systems Administrator transitioning to Data Science. Expert in Windows environments and Python-led analytics.</p>
+                
+                <hr style="margin: 20px 0; opacity: 0.2;">
+                
+                <a href="natnael_cv.pdf" class="btn-sidebar" style="background: var(--success);">
+                    <i class="fas fa-file-download"></i> Download CV
+                </a>
+                <a href="certifications.pdf" class="btn-sidebar" style="background: var(--accent);">
+                    <i class="fas fa-award"></i> View Certifications
+                </a>
 
-            <h3>Technical Skills</h3>
-            <div class="skills-icons" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 30px;">
-                <div style="text-align: center;"><i class="fab fa-python" style="font-size: 24px; color: #3776ab;"></i><p style="font-size: 11px;">Python</p></div>
-                <div style="text-align: center;"><i class="fas fa-chart-line" style="font-size: 24px; color: #27ae60;"></i><p style="font-size: 11px;">Data Analytics</p></div>
-                <div style="text-align: center;"><i class="fas fa-brain" style="font-size: 24px; color: #e67e22;"></i><p style="font-size: 11px;">Machine Learning</p></div>
-                <div style="text-align: center;"><i class="fab fa-windows" style="font-size: 24px; color: #0078d6;"></i><p style="font-size: 11px;">Windows Admin</p></div>
-            </div>
+                <h3 style="margin-top: 30px;">Skills</h3>
+                <div class="skills-icons" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: center;">
+                    <div><i class="fab fa-python" style="color: #3776ab; font-size: 1.5rem;"></i><p>Python</p></div>
+                    <div><i class="fas fa-chart-line" style="color: #27ae60; font-size: 1.5rem;"></i><p>Analytics</p></div>
+                    <div><i class="fas fa-brain" style="color: #e67e22; font-size: 1.5rem;"></i><p>ML</p></div>
+                    <div><i class="fab fa-windows" style="color: #0078d6; font-size: 1.5rem;"></i><p>Admin</p></div>
+                </div>
 
-            <h3>Project Showcase</h3>
-            <div class="video-container" style="margin-bottom:20px;">
-                <video width="100%" controls style="border-radius: 8px; border: 1px solid #ddd;">
+                <h3 style="margin-top: 30px;">Project Demo</h3>
+                <video width="100%" controls style="border-radius: 8px;">
                     <source src="natnael_cv2.mp4" type="video/mp4">
                 </video>
-                <p style="font-size: 12px; color: #666; text-align: center;">Video: System Demo</p>
+            </div>
+
+            <div id="contact" style="margin-top: 30px; background: var(--primary); padding: 25px; border-radius: 12px; color: white;">
+                <div id="contact" style="margin-top: 30px; background: var(--primary); padding: 25px; border-radius: 12px; color: white;">
+    <h3>Contact Me</h3>
+    <form action="https://formspree.io/f/xwvwpwkl" method="POST">
+        <input type="email" name="email" placeholder="Your Email" required style="width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 4px; border: none;">
+        <textarea name="message" placeholder="Message" rows="3" style="width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 4px; border: none;"></textarea>
+        <button type="submit" style="width: 100%; padding: 10px; background: var(--accent); color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Send</button>
+    </form>
+</div>
+                    <input type="email" name="email" placeholder="Your Email" required style="width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 4px; border: none;">
+                    <textarea name="message" placeholder="Message" rows="3" style="width: 100%; padding: 10px; margin-bottom: 10px; border-radius: 4px; border: none;"></textarea>
+                    <button type="submit" style="width: 100%; padding: 10px; background: var(--accent); color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Send</button>
+                </form>
             </div>
         </aside>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Natnael Balcha | Data Science Portfolio</p>
+    <footer style="margin-top: 60px; padding: 40px 0; background: #eee; text-align: center;">
+        <p>&copy; 2026 Natnael Balcha. Built with Python & Pure Logic.</p>
     </footer>
 
     <script>
